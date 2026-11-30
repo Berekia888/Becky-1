@@ -1,7 +1,7 @@
 # Berekia GUMEDZOE - Group 4 (Scenario File A)
 #
 # QUESTION 1 - What goes in?
-# The input file is scenarios_A.csv. It uses a tab character (\t) as its separator and has 14 columns per row:
+# The input file is scenarios_A.csv. It uses a tab character (\t) as its separator and has 14 columns per row: 
 # column 0 is the scenario number, column 1 is the situation description, columns 2-4 are the texts for options A, B, and C,
 # columns 5-7 are the budget changes (integers), columns 8-10 are the reputation changes (integers),
 # and columns 11-13 are the feedback messages for each option.
